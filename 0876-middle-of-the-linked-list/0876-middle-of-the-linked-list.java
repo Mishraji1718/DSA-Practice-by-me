@@ -10,28 +10,36 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        int length = 0;
-        ListNode temp = head;
-        while(temp != null){
-            length++;
-            temp = temp.next;
+        // fast and slow pointer approach 
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast != null && fast.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        if(length == 1){
-            return head;
-        }
-        if(length % 2 != 0){
-            temp = head;
-            for(int i = 0;i<length/2;i++){
-                temp = temp.next;
-            }
-            return temp;
-        }
-        else {
-            temp = head;
-            for(int i = 0;i<length/2;i++){
-                temp = temp.next;
-            }
-            return temp;
-        }
+        return slow;
+        // int length = 0;
+        // ListNode temp = head;
+        // while(temp != null){
+        //     length++;
+        //     temp = temp.next;
+        // }
+        // if(length == 1){
+        //     return head;
+        // }
+        // if(length % 2 != 0){
+        //     temp = head;
+        //     for(int i = 0;i<length/2;i++){
+        //         temp = temp.next;
+        //     }
+        //     return temp;
+        // }
+        // else {
+        //     temp = head;
+        //     for(int i = 0;i<length/2;i++){
+        //         temp = temp.next;
+        //     }
+        //     return temp;
+        // }
     }
 }
