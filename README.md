@@ -6,20 +6,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0234-palindrome-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 <!---LeetCode Topics End-->
