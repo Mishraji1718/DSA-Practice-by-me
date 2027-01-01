@@ -26,4 +26,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0234-palindrome-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## Array
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0152-maximum-product-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/Mishraji1718/DSA-Practice-by-me/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
